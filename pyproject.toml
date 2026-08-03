@@ -1,0 +1,9 @@
+[project]
+name = "return-abuse-detection"
+version = "1.0.0"
+description = "PySpark pipeline for detecting risky customer return behavior"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
